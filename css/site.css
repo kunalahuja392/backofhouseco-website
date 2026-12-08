@@ -49,8 +49,8 @@ p { margin: 0 0 1rem; }
 .top { position: sticky; top: 0; z-index: 30; background: rgba(246,241,232,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
 .top .wrap { display: flex; align-items: center; gap: 1.5rem; height: 70px; }
 .logo { display: flex; align-items: center; gap: .55rem; font: 700 1.15rem var(--serif); color: var(--ink); text-decoration: none; }
-.logo .mark { width: 34px; height: 34px; border-radius: 9px; background: var(--green); color: #fff; display: grid; place-items: center; font: 800 1rem var(--sans); position: relative; }
-.logo .mark::after { content: ""; position: absolute; right: -3px; bottom: -3px; width: 12px; height: 12px; border-radius: 50%; background: var(--orange); border: 2px solid var(--cream); }
+.logo .mark { width: 36px; height: 36px; object-fit: contain; flex: none; }
+
 .menu { display: flex; gap: 1.4rem; margin-left: auto; align-items: center; }
 .menu a { color: var(--ink); text-decoration: none; font-weight: 500; font-size: .95rem; }
 .menu a:hover, .menu a.on { color: var(--green-2); }
@@ -180,7 +180,7 @@ footer a { color: #cfc8bb; text-decoration: none; display: block; padding: .2rem
 footer a:hover { color: #fff; }
 footer h4 { color: #fff; font-family: var(--sans); font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; }
 footer .logo { color: #fff; }
-footer .logo .mark::after { border-color: #17140f; }
+
 footer .base { border-top: 1px solid #2c2820; margin-top: 2.5rem; padding-top: 1.2rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; color: #8d877b; font-size: .85rem; }
 @media (max-width: 860px) { footer .cols { grid-template-columns: 1fr 1fr; } }
 

@@ -45,7 +45,7 @@ export function layout(active) {
   const here = location.pathname.split("/").pop() || "index.html";
   document.body.insertAdjacentHTML("afterbegin", `
   <header class="top"><div class="wrap">
-    <a class="logo" href="index.html"><span class="mark">B</span>Back of House Co</a>
+    <a class="logo" href="index.html"><img class="mark" src="img/brand/icon.png" alt="">Back of House Co</a>
     <nav class="menu" id="menu">
       ${NAV.map(([h, t]) => `<a href="${h}" class="${h === here || t === active ? "on" : ""}">${t}</a>`).join("")}
       <a href="account.html" id="acct">My account</a>
@@ -57,7 +57,7 @@ export function layout(active) {
   document.body.insertAdjacentHTML("beforeend", `
   <footer><div class="wrap">
     <div class="cols">
-      <div><a class="logo" href="index.html"><span class="mark">B</span>Back of House Co</a>
+      <div><a class="logo" href="index.html"><img class="mark" src="img/brand/icon-light.png" alt="">Back of House Co</a>
         <p style="margin-top:1rem;max-width:22rem">Everything your kitchen runs on — sourced, priced and delivered by one team. Order before 4 PM, delivered tomorrow.</p></div>
       <div><h4>Services</h4><a href="services.html#supplies">Supplies & procurement</a><a href="services.html#equipment">Kitchen equipment & setup</a>
         <a href="services.html#packaging">Packaging & disposables</a><a href="services.html#sourcing">Vendor sourcing & savings</a><a href="services.html#consulting">Consulting</a></div>
