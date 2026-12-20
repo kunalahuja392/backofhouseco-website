@@ -40,7 +40,7 @@ export const cart = {
 };
 
 // ------------------------------------------------------------- layout
-const NAV = [["index.html", "Home"], ["services.html", "Services"], ["shop.html", "Shop"], ["vendors.html", "Sell with us"], ["index.html#contact", "Contact"]];
+const NAV = [["index.html", "Home"], ["consultancy.html", "Consultancy"], ["supply-chain.html", "Supply chain"], ["pos.html", "POS"], ["founders.html", "Founders"], ["shop.html", "Shop"], ["index.html#contact", "Contact"]];
 export function layout(active) {
   const here = location.pathname.split("/").pop() || "index.html";
   document.body.insertAdjacentHTML("afterbegin", `
@@ -58,13 +58,13 @@ export function layout(active) {
   <footer><div class="wrap">
     <div class="cols">
       <div><a class="logo" href="index.html"><img class="mark" src="img/brand/icon-light.png" alt="">Back of House Co</a>
-        <p style="margin-top:1rem;max-width:22rem">Everything your kitchen runs on — sourced, priced and delivered by one team. Order before 4 PM, delivered tomorrow.</p></div>
-      <div><h4>Services</h4><a href="services.html#supplies">Supplies & procurement</a><a href="services.html#equipment">Kitchen equipment & setup</a>
-        <a href="services.html#packaging">Packaging & disposables</a><a href="services.html#sourcing">Vendor sourcing & savings</a><a href="services.html#consulting">Consulting</a></div>
-      <div><h4>Company</h4><a href="shop.html">Online shop</a><a href="vendors.html">Become a vendor</a><a href="${PORTAL}">Client login</a><a href="account.html">My shop orders</a></div>
+        <p style="margin-top:1rem;max-width:22rem">Restaurant consultancy, supply chain with automatic inventory, and POS — one team behind your kitchen. Order before 4 PM, delivered tomorrow.</p></div>
+      <div><h4>What we do</h4><a href="consultancy.html">Restaurant consultancy</a><a href="supply-chain.html">Supply chain & auto inventory</a>
+        <a href="pos.html">POS & billing</a><a href="services.html#equipment">Kitchen equipment & setup</a><a href="services.html#packaging">Packaging & disposables</a><a href="services.html">All services</a></div>
+      <div><h4>Company</h4><a href="founders.html">Founders</a><a href="shop.html">Online shop</a><a href="vendors.html">Become a vendor</a><a href="${PORTAL}">Client login</a><a href="account.html">My shop orders</a></div>
       <div><h4>Talk to us</h4><div id="fContact"></div></div>
     </div>
-    <div class="base"><span>© ${new Date().getFullYear()} Back of House Co</span><span>Supplies · Equipment · Packaging · Consulting</span></div>
+    <div class="base"><span>© ${new Date().getFullYear()} Back of House Co</span><span>Consultancy · Supply chain · POS · Equipment</span></div>
   </div></footer>`);
   $("#burger").onclick = () => $("#menu").classList.toggle("open");
   cart.badge();
@@ -109,7 +109,7 @@ export function bindLeadForm(form, service = "") {
   };
 }
 
-export const SERVICES = ["Supplies & procurement", "Kitchen equipment & setup", "Packaging & disposables", "Vendor sourcing & cost saving", "Consulting", "Online shop order", "Other"];
+export const SERVICES = ["Restaurant consultancy", "Supply chain & auto inventory", "POS & billing", "Supplies & procurement", "Kitchen equipment & setup", "Packaging & disposables", "Vendor sourcing & cost saving", "Online shop order", "Other"];
 export const leadFormHTML = (title = "Tell us what you need") => `
   <form class="form" id="lead" autocomplete="on">
     <div class="full"><h3>${title}</h3><p class="muted small">We usually call back within a few working hours.</p></div>

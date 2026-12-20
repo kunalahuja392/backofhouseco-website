@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Supply chain with automatic inventory — Back of House Co</title>
+  <meta name="description" content="How Back of House Co runs your restaurant's supply chain: one A-to-Z ordering list, daily stock count, automatic re-ordering, best-rate vendors, a coordinator on every order and next-day delivery.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css?v=2">
+  <link rel="icon" type="image/png" href="img/brand/favicon-64.png">
+  <link rel="apple-touch-icon" href="img/brand/apple-touch-icon.png">
+</head>
+<body>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Supply chain · automatic inventory</span>
+        <h1>Never run out. <em>Never over-order.</em></h1>
+        <p class="lead">Count your stock at the end of the day — the app works out what to order, we buy it from the best-rate vendor, and it reaches your kitchen tomorrow.</p>
+        <div class="ctas">
+          <a class="btn primary" href="index.html?service=Supply%20chain%20%26%20auto%20inventory#contact">Set up my ordering list →</a>
+          <a class="btn" href="#how">See how it works</a>
+        </div>
+        <div class="trust">
+          <div><b>4 PM</b>order cut-off</div>
+          <div><b>Next day</b>delivery</div>
+          <div><b>Auto</b>re-ordering from stock</div>
+        </div>
+      </div>
+      <div class="hero-photo reveal">
+        <div class="photo tilt"><img src="img/site/supply-delivery.webp" alt="Morning delivery of fresh produce and supplies at a restaurant back door" width="1600" height="900"></div>
+        <div class="chip-card"><b>Delivered 9 AM</b>Vegetables, dairy, dry goods, disposables and cleaning — one delivery, one bill.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="how">
+    <div class="wrap">
+      <div class="head reveal"><span class="eyebrow">How it works</span><h2>From your shelf to your door, in six steps.</h2>
+        <p class="muted">You do step 2. We do the rest — and you can see every step in the app.</p></div>
+      <div class="flow reveal">
+        <div class="node"><div class="e">📒</div><h4>Your A-to-Z list</h4><p>We build one ordering list from what you buy today — your items, your prices.</p></div>
+        <div class="node"><div class="e">✍️</div><h4>Count stock</h4><p>At closing, enter what's left on the shelf. Takes a few minutes on your phone.</p></div>
+        <div class="node"><div class="e">⚡</div><h4>Auto order</h4><p>Items below their level are ordered automatically, in the right quantity.</p></div>
+        <div class="node"><div class="e">🏷️</div><h4>Best-rate vendor</h4><p>Your coordinator places it with the cheapest active vendor for each item.</p></div>
+        <div class="node"><div class="e">🚚</div><h4>Next-day delivery</h4><p>Order before 4 PM, delivered tomorrow — by our porter or the vendor.</p></div>
+        <div class="node"><div class="e">🧾</div><h4>Bill &amp; reports</h4><p>One invoice, easy UPI / bank payment, and spend reports by item and category.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="auto">
+    <div class="wrap split" style="align-items:start">
+      <div class="reveal">
+        <span class="eyebrow">Automatic inventory, explained</span>
+        <h2>Two numbers per item. That's all.</h2>
+        <p class="muted">For every item on your list we agree two levels with you, based on how fast you use it:</p>
+        <ul class="checks">
+          <li><b>Re-order level</b> — when stock falls to this, it's time to buy.</li>
+          <li><b>Fill-to level</b> — how much you want on the shelf after delivery.</li>
+        </ul>
+        <p class="muted" style="margin-top:1rem">When you count your stock, the app compares it with these levels. Anything at or below its re-order level goes into tomorrow's order — just enough to fill back up. Items that you buy in fixed packs can order a fixed quantity instead.</p>
+        <p class="muted">You can always change the quantity or add items before it's placed. Nothing is ordered twice, and items above their level are left alone.</p>
+      </div>
+      <div class="demo reveal" id="demo">
+        <div class="row"><b style="font-family:var(--serif);font-size:1.2rem">Try it: Tomatoes</b><span class="pill">Re-order at 5 kg · Fill to 15 kg</span></div>
+        <label for="cnt" style="margin-top:1.2rem">Stock you counted tonight: <span id="cntv">4</span> kg</label>
+        <input type="range" id="cnt" min="0" max="18" step="0.5" value="4" aria-describedby="res">
+        <div class="bar" aria-hidden="true"><div class="fill" id="fill"></div><div class="order" id="ord"></div><div class="mk" id="mkR" title="Re-order level"></div><div class="mk t" id="mkT" title="Fill-to level"></div></div>
+        <div class="legend"><span><i style="background:#18191a"></i>On the shelf</span><span><i style="background:var(--orange)"></i>Auto order</span><span><i style="background:#b4372f"></i>Re-order level</span><span><i style="background:#2f7d4f"></i>Fill-to level</span></div>
+        <div class="result" id="res" aria-live="polite"></div>
+        <p class="small muted" style="margin:.8rem 0 0">Example only. Your levels are set item by item with your coordinator.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark">
+    <div class="wrap split">
+      <div class="reveal">
+        <span class="eyebrow">Every order, on the clock</span>
+        <h2>A coordinator owns your order until it's paid.</h2>
+        <p class="muted">Each order is assigned to a named coordinator, whose number you see in the app. Every step has a time limit, so nothing waits in someone's inbox.</p>
+        <ol class="timeline" style="margin-top:1.2rem">
+          <li><span class="t">Within 2 working hours</span><b>Assigned to your coordinator</b></li>
+          <li><span class="t">Within 1 working hour</span><b>Acknowledged</b></li>
+          <li><span class="t">Within 2 working hours</span><b>Placed with the best-rate vendor</b></li>
+          <li><span class="t">Follow-ups</span><b>Checked with the vendor until it ships</b></li>
+          <li><span class="t">Next day</span><b>Delivered and confirmed</b></li>
+          <li><span class="t">Within 24 hours</span><b>Billed and closed</b></li>
+        </ol>
+      </div>
+      <div class="photo reveal"><img src="img/site/inventory.webp" alt="A kitchen manager checking stock levels on a tablet in an organised store room" width="1600" height="900" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head reveal"><span class="eyebrow">What's included</span><h2>Built for the way kitchens actually buy.</h2></div>
+      <div class="grid3">
+        <div class="feat reveal"><div class="ic">🏷️</div><h3>Best rate, every item</h3><p>Several vendors per product. We order from the cheapest active one and switch when a vendor lets you down.</p></div>
+        <div class="feat reveal"><div class="ic">💰</div><h3>Your prices, agreed upfront</h3><p>Clear mark-ups by category, set for your outlet. Market-priced items show "price on request" and are confirmed before billing.</p></div>
+        <div class="feat reveal"><div class="ic">📱</div><h3>Order in two minutes</h3><p>Your list on your phone — tap quantities and send. No calls, no lost WhatsApp messages.</p></div>
+        <div class="feat reveal"><div class="ic">📍</div><h3>Live tracking</h3><p>See each order move from placed to delivered, with your coordinator's number on every order.</p></div>
+        <div class="feat reveal"><div class="ic">➕</div><h3>Ask for anything</h3><p>Need a new product? Request it in the app. Found it cheaper somewhere? Tell us and we check it.</p></div>
+        <div class="feat reveal"><div class="ic">🧾</div><h3>Clean bills &amp; payments</h3><p>One proper invoice per order, UPI or bank payment, and your pending balance always visible.</p></div>
+        <div class="feat reveal"><div class="ic">📊</div><h3>Reports that help</h3><p>Spend by category and by item, month by month — so you can see where your money goes.</p></div>
+        <div class="feat reveal"><div class="ic">🛟</div><h3>Complaints handled</h3><p>Wrong item or short quantity? Raise it in the app and your coordinator sorts it out.</p></div>
+        <div class="feat reveal"><div class="ic">🧺</div><h3>A to Z in one place</h3><p>Vegetables, dairy, meat, dry goods, bakery, beverages, disposables, packaging, cleaning and gas.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap"><div class="cta-band reveal"><h2>Send us your current ordering list — we'll price it for free.</h2><a class="btn light" href="index.html?service=Supply%20chain%20%26%20auto%20inventory#contact">Get started →</a></div></div>
+  </section>
+</main>
+<script type="module">
+  import { layout, $ } from "./js/site.js?v=2";
+  layout("Supply chain");
+  const R = 5, T = 15, MAX = 18, pct = (v) => (v / MAX) * 100 + "%";
+  $("#mkR").style.left = pct(R); $("#mkT").style.left = pct(T);
+  const upd = () => {
+    const c = Number($("#cnt").value), need = c <= R ? Math.round((T - c) * 10) / 10 : 0;
+    $("#cntv").textContent = c;
+    $("#fill").style.width = pct(c);
+    $("#ord").style.left = pct(c); $("#ord").style.width = need ? pct(need) : "0";
+    const r = $("#res");
+    r.className = "result" + (need ? "" : " none");
+    r.textContent = need ? `${c} kg is at or below the re-order level, so tomorrow's order gets ${need} kg — back up to ${T} kg.`
+                         : `${c} kg is above the re-order level (${R} kg). Nothing is ordered today.`;
+  };
+  $("#cnt").addEventListener("input", upd); upd();
+</script>
+</body>
+</html>
